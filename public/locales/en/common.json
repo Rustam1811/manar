@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "about": "About",
+    "services": "Services",
+    "projects": "Projects",
+    "process": "Process",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "I create digital products that work as a business.",
+    "subtitle": "Web applications, interfaces, platforms. Fast. Clean. With growth.",
+    "cta_primary": "Discuss project",
+    "cta_secondary": "View works"
+  },
+  "about": {
+    "title": "About me",
+    "description": "I'm a developer and product manager. My projects — Optimus, Coffee App, B2B Factory, WayToTalk. I create web products that look premium, work fast, and deliver results."
+  },
+  "services": {
+    "title": "What I do",
+    "service1_title": "Interface development",
+    "service1_desc": "Fast, clean, well-thought UI",
+    "service2_title": "UX design",
+    "service2_desc": "Logic, scenarios, convenience",
+    "service3_title": "Turnkey MVP",
+    "service3_desc": "Idea → prototype → prod",
+    "service4_title": "Business functions",
+    "service4_desc": "Analytics, roles, access, dashboards, CRM"
+  },
+  "projects": {
+    "title": "Projects",
+    "optimus": {
+      "name": "Optimus",
+      "task": "School platform",
+      "solution": "Created a unified system for students, teachers, and parents",
+      "result": "Launched in 5+ schools"
+    },
+    "coffee": {
+      "name": "Coffee App",
+      "task": "Coffee shop mobile app",
+      "solution": "Developed an app with bonuses and orders",
+      "result": "3000+ active users"
+    },
+    "b2b": {
+      "name": "B2B Factory",
+      "task": "Corporate website + catalog",
+      "solution": "Created a presentation site with a product catalog",
+      "result": "40% increase in leads"
+    },
+    "waytotalk": {
+      "name": "WayToTalk",
+      "task": "Service for couples",
+      "solution": "Platform for communication and conflict resolution",
+      "result": "MVP launched, first users"
+    }
+  },
+  "process": {
+    "title": "Work process",
+    "step1": "Diagnostics",
+    "step2": "Design",
+    "step3": "MVP",
+    "step4": "Product growth"
+  },
+  "cta": {
+    "title": "Ready to launch a product?",
+    "description": "I take 2–3 projects at a time. If you need a quick result — write.",
+    "whatsapp": "Contact on WhatsApp",
+    "brief": "Send brief"
+  },
+  "footer": {
+    "rights": "© 2025 MR Studio. All rights reserved."
+  }
+}
